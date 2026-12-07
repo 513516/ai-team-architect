@@ -1,0 +1,14 @@
+{
+  "name": "voex-ai",
+  "owner": {
+    "name": "Voex-AI Consulting"
+  },
+  "plugins": [
+    {
+      "name": "ai-team-architect",
+      "source": "./plugins/ai-team-architect",
+      "description": "Design and launch your first team of 3-5 AI agents with prompts, workflow, QA and a 7-day launch plan.",
+      "version": "0.1.0"
+    }
+  ]
+}
