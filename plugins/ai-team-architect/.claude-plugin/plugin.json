@@ -1,0 +1,12 @@
+{
+  "name": "ai-team-architect",
+  "version": "0.1.0",
+  "description": "Design and launch your first team of 3-5 AI agents: use case, roles, ready-to-paste prompts, handoffs, tool stack, QA plan and a 7-day launch plan.",
+  "author": {
+    "name": "Voex-AI Consulting"
+  },
+  "homepage": "https://github.com/513516/ai-team-architect",
+  "repository": "https://github.com/513516/ai-team-architect",
+  "license": "MIT",
+  "keywords": ["ai-agents", "multi-agent", "prompt-engineering", "automation", "small-business"]
+}
